@@ -1,0 +1,15 @@
+# SP80 Instruction Set
+
+## SP80 Registers
+
+SP80 processor comprises the following registers.
+
+* **PC**, or Program Counter. A 16-bits register that points to the next instruction to be executed. 
+* **ST**, or Status register. A 8-bits register comprised by flags that describe the status of the execution. 
+* **SP**, or Stack Pointer register. A 16-bits register that points to the top of the runtime stack. 
+* **R0** to **R7**. Eight general purpose 8-bits registers. 
+* **A0** to **A3**. Four general purpose 16-bits registers specially useful to manage memory addresses. Each A register is backed by a pair of R registers with the following combination.
+  * A0 is R0+R1. Leftmost byte of A0 is R0, rightmost byte of A0 is R1.
+  * A1 is R2+R3. Leftmost byte of A1 is R2, rightmost byte of A1 is R3.
+  * A2 is R4+R5. Leftmost byte of A2 is R4, rightmost byte of A2 is R5.
+  * A3 is R6+R7. Leftmost byte of A3 is R6, rightmost byte of A3 is R7.
