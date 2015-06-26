@@ -1,5 +1,3 @@
-# SP80 Instruction Set
-
 ## SP80 Registers
 
 SP80 processor comprises the following registers.
@@ -26,3 +24,16 @@ The status register is comprised by the following flags.
 * Bit 5.Reserved
 * Bit 6.Reserved
 * Bit 7, **flag	I**. Interrupt flag. Set when interrupts are enabled.
+
+## SP-80 Instruction Set
+
+### Arithmetic & logic operations
+
+#### ADD
+
+**add Rd, Rs**
+
+|1|1|1|1|1|0|0|0|0|0|Rd|Rs|		
+
+Performs an arithmetic addition of the two values stored in Rs and Rd registers and saves the results in Rd. 
+
