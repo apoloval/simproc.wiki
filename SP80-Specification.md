@@ -33,7 +33,9 @@ The status register is comprised by the following flags.
 
 **add Rd, Rs**
 
-|1|1|1|1|1|0|0|0|0|0|Rd|Rs|		
+| 15| 14| 13| 12| 11| 10|  9|  8|  7|  6|  5|  4|  3|  2|  1|  0|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  1|  1|  1|  1|  1|  0|  0|  0|  0|  0|     Rd   ||       Rs ||
+
 
 Performs an arithmetic addition of the two values stored in Rs and Rd registers and saves the results in Rd. 
-
