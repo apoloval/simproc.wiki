@@ -29,11 +29,11 @@ The status register is comprised by the following flags.
 
 ### Arithmetic & logic operations
 
-#### ADD
+#### ADD - Add without carry
 
 **add Rd, Rs**
 
-Performs an arithmetic addition of the two values stored in Rs and Rd registers and saves the results in Rd. 
+Performs an arithmetic addition of the two values stored in Rs and Rd registers and saves the results in Rd. Carry flag is ignored. 
 
 Operation: Rd <- Rd + Rs
 
@@ -45,3 +45,7 @@ Opcode:
 
 Where `DDD` encodes Rd and `SSS` encodes Rs. 
 
+Status flags:
+* **C** is set if Rd+Rs>0xff, unset otherwise.
+* **Z** is set if Rd+Rs=0, unset otherwise
+* **N** is set if (Rd+Rs)&0x80>0, unset otherwise
