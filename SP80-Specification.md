@@ -46,6 +46,7 @@ Opcode:
 Where `DDD` encodes Rd and `SSS` encodes Rs. 
 
 Status flags:
-* **C** is set if Rd+Rs>0xff, unset otherwise.
-* **Z** is set if Rd+Rs=0, unset otherwise
-* **N** is set if (Rd+Rs)&0x80>0, unset otherwise
+* **C** is set if there was a carry from the result (_Rd+Rs>0xff_), cleared otherwise.
+* **Z** is set if result was zero (_Rd+Rs=0_), cleared otherwise
+* **N** is set if result was negative (_(Rd+Rs)&0x80>0_), cleared otherwise
+* **V** is set if two's complement overflow (_sign(Rs)=sign(Rd)!=sign(Rs+Rd)_), cleared otherwise. 
